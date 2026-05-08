@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="document">
+	<name>Adsız harita</name>
+	<gx:CascadingStyle kml:id="__managed_style_0D251D54663F3E681C53_normal">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07BA1729213F3E6490FC_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.8</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07BA1729213F3E6490FC_normal">
+		<Style>
+			<IconStyle>
+				<scale>1.5</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D251D54663F3E681C53_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>12</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0D251D54663F3E681C53">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0D251D54663F3E681C53_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0D251D54663F3E681C53_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_07BA1729213F3E6490FC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_07BA1729213F3E6490FC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_07BA1729213F3E6490FC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0DEEF599333F3E62CAC3">
+		<name>Defne Defnem Hotel</name>
+		<LookAt>
+			<longitude>31.3864748892609</longitude>
+			<latitude>36.78675620471293</latitude>
+			<altitude>30.00659878625347</altitude>
+			<heading>5.034582607746784e-08</heading>
+			<tilt>0.4858627315272229</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>782.010162769875</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07BA1729213F3E6490FC</styleUrl>
+		<Point>
+			<coordinates>31.38494533548294,36.78692839067745,27.09060866453865</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AF8F6D51A3F3E667F9C">
+		<name>Change Office</name>
+		<LookAt>
+			<longitude>31.38720622363664</longitude>
+			<latitude>36.78587960858162</latitude>
+			<altitude>36.11487336895814</altitude>
+			<heading>4.428704521072135e-08</heading>
+			<tilt>0.485819753047609</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>218.4019625047222</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07BA1729213F3E6490FC</styleUrl>
+		<Point>
+			<coordinates>31.38730232814369,36.78570277117591,36.96629101854329</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06ABA2A3F83F3E67FEAF">
+		<name>Change Office Road</name>
+		<LookAt>
+			<longitude>31.38694423592269</longitude>
+			<latitude>36.78586994233676</latitude>
+			<altitude>34.97696833618716</altitude>
+			<heading>0.1790494158123183</heading>
+			<tilt>0.4858146027946171</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>150.8790447202955</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D251D54663F3E681C53</styleUrl>
+		<LineString>
+			<coordinates>
+				31.38494395032909,36.78695741405379,0 31.38504410137691,36.78668726955411,0 31.38568835197923,36.78638791182356,0 31.38579569224613,36.78629280706669,0 31.38592309525307,36.78627176285888,0 31.38613111139002,36.78619107541007,0 31.38661588536183,36.78594998476279,0 31.38698677833686,36.78578987698287,0 31.3872897004417,36.78565354004935,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>
