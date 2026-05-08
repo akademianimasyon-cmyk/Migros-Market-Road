@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="document">
+	<name>Adsız harita</name>
+	<StyleMap id="__managed_style_039C422B523F3E5AF3C8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_039C422B523F3E5AF3C8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_039C422B523F3E5AF3C8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_039C422B523F3E5AF3C8_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>18</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_039C422B523F3E5AF3C8_normal">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>12</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0789A57DD23F3E5803A6_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0789A57DD23F3E5803A6_normal">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0789A57DD23F3E5803A6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0789A57DD23F3E5803A6_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0789A57DD23F3E5803A6_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="013755C1E73F3E580396">
+		<name>Defne Defnem Hotel</name>
+		<LookAt>
+			<longitude>31.38253126800188</longitude>
+			<latitude>36.78692695935866</latitude>
+			<altitude>19.13747001304238</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1222.792847195815</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0789A57DD23F3E5803A6</styleUrl>
+		<Point>
+			<coordinates>31.38498042203506,36.78697432994055,26.89148870315843</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0765B372C53F3E588960">
+		<name>Migros Market</name>
+		<LookAt>
+			<longitude>31.38945534932758</longitude>
+			<latitude>36.78771371171548</latitude>
+			<altitude>35.62278503768381</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1685.637083217152</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0789A57DD23F3E5803A6</styleUrl>
+		<Point>
+			<coordinates>31.39684136429614,36.78671408157275,30.57718031836779</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0635F354B63F3E5AA117">
+		<name>Migros Market Road</name>
+		<LookAt>
+			<longitude>31.39589742777857</longitude>
+			<latitude>36.78608079274795</latitude>
+			<altitude>28.27060429272333</altitude>
+			<heading>8.13951038936036e-08</heading>
+			<tilt>0.1223158101260932</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>828.2838690500648</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_039C422B523F3E5AF3C8</styleUrl>
+		<LineString>
+			<coordinates>
+				31.38497415367275,36.7869275677994,0 31.38504624604551,36.78666379086848,0 31.38867784244687,36.78506739391652,0 31.38890407299734,36.78496393441821,0 31.38985750541863,36.7839895917274,0 31.39182913760089,36.78460668176047,0 31.39627601130696,36.78633153963427,0 31.39695615576029,36.78665345535822,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>
